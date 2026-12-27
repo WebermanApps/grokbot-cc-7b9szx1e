@@ -1,0 +1,835 @@
+{
+ "title": "Ongoing Projects",
+ "last_updated": "2026-12-27",
+ "notes": "Every agent on the team with its projects and routines. Stages: Active, Waiting, Planned, Suggested. Routines come from each agent's published routines.json. Update this file, then commit and push; the page stays locked.",
+ "stages": [
+  "Active",
+  "Waiting",
+  "Planned",
+  "Suggested"
+ ],
+ "agents": [
+  {
+   "name": "Grok Bot",
+   "role": "Main Bot",
+   "group": "Lead",
+   "projects": [
+    {
+     "title": "Master To-Do List App & PDF",
+     "stage": "Active",
+     "summary": "Your Side, In The Middle, And Agent Side Lists In One Branded App Plus PDF; Updated Dec 27 With Maple's Accounts.",
+     "next": "Keep Syncing Completed, Trashed, And New Items.",
+     "link": {
+      "label": "Open Master To-Do List",
+      "url": "https://webermanapps.github.io/mt-8aeb77fe/"
+     },
+     "source": "Master To-Do List Repo, Dec 27"
+    },
+    {
+     "title": "Elon's Suggestions Tracker",
+     "stage": "Active",
+     "summary": "Living List Of Elon's Suggestions, Live As A Page And As A Dashboard Section, With A Weekday Auto-Update.",
+     "next": "Weekday Routine Adds New Suggestions To The Page And Dashboard.",
+     "link": {
+      "label": "Open Elon's Suggestions Page",
+      "url": "https://cursor.com/canvas/store-de078f70-696b-4e81-a426-6c1dda29a8ea/0f857af0-e6ae-4016-be9d-382266aeb1e7"
+     },
+     "source": "Dashboard Repo, Dec 27"
+    },
+    {
+     "title": "Email & Text Productivity Audit",
+     "stage": "Planned",
+     "summary": "Once Email Sorting Finishes, Review Emails And Texts And Send Takeaways To Research And Coach.",
+     "next": "Wait For Email Sorting To Finish, Then Start The Review.",
+     "source": "Memory, Dec 27"
+    },
+    {
+     "title": "Parents' Trip Cheat Sheet & Onward-Ticket Proof",
+     "stage": "Waiting",
+     "summary": "Step-By-Step Trip Guide For Your Parents Plus One Folder Of Booking Confirmations As Onward-Ticket Proof.",
+     "next": "Final Review.",
+     "source": "Task Brief, Dec 27; Team Feed Nov 30"
+    },
+    {
+     "title": "MaxWeberman.com Takeover & Rebuild",
+     "stage": "Planned",
+     "summary": "Three Phases: Take The Site Over From Lenny With Nothing Changing For Visitors, Redraft And Republish At The Same URL, Then Add A Portfolio Page.",
+     "next": "Phase 1: Take Over The Site From Lenny.",
+     "source": "Memory, Oct 15 Plan"
+    },
+    {
+     "title": "March 2027 Smoke Escape Planning",
+     "stage": "Planned",
+     "summary": "Family Rental For March 2027 To Escape Northern Thailand Smoke. Okinawa And Lisbon Are Top Choices So Far; No Destination Chosen Yet.",
+     "next": "Choose A Destination.",
+     "source": "Memory, Dec 16"
+    },
+    {
+     "title": "Starlink Mini Travel Setup & Grok Bot Phone Call Test",
+     "stage": "Planned",
+     "summary": "Portable Starlink For Travel. The $99 Mini Kit Promo Ends Dec 31 / Jan 1.",
+     "next": "Decide On The $99 Mini Kit Before The Promo Ends.",
+     "link": {
+      "label": "Open Starlink Roam",
+      "url": "https://www.starlink.com/roam"
+     },
+     "source": "Dec 27 Conversation"
+    },
+    {
+     "title": "Maple's Accounts & Benefits",
+     "stage": "Waiting",
+     "summary": "Trump Account $1,000 Seed, Michigan MESP 529, And 2026 Child Tax Credit Are On Your Side Of The To-Do List.",
+     "next": "Confirm Maple's SSN, Then Claim The Trump Account.",
+     "link": {
+      "label": "Open Master To-Do List",
+      "url": "https://webermanapps.github.io/mt-8aeb77fe/"
+     },
+     "source": "Master To-Do List, Dec 27"
+    },
+    {
+     "title": "Data Broker Privacy Scrub",
+     "stage": "Waiting",
+     "summary": "3 Sites Waiting On Yahoo Confirmation Clicks; 3 Direct Links For Manual Opt-Out.",
+     "next": "Click The Yahoo Confirmation Links And Finish The 3 Manual Opt-Outs.",
+     "source": "Task Brief, Dec 27"
+    },
+    {
+     "title": "Full 2026 Financial Recap",
+     "stage": "Planned",
+     "summary": "Open Agent Side Item On The Master To-Do List.",
+     "next": "Build The Recap.",
+     "link": {
+      "label": "Open Master To-Do List",
+      "url": "https://webermanapps.github.io/mt-8aeb77fe/"
+     },
+     "source": "Master To-Do List, Dec 27"
+    },
+    {
+     "title": "Organize Websites",
+     "stage": "Planned",
+     "summary": "URLs, Hosting, And Extensions Like /agnes, /blog, /niko, And Manochannel. Open Agent Side Item.",
+     "next": "Organize The Site List.",
+     "link": {
+      "label": "Open Master To-Do List",
+      "url": "https://webermanapps.github.io/mt-8aeb77fe/"
+     },
+     "source": "Master To-Do List, Dec 27"
+    },
+    {
+     "title": "Create Credit Card Value / Score App",
+     "stage": "Planned",
+     "summary": "Open Agent Side Item On The Master To-Do List.",
+     "next": "Plan And Build The App.",
+     "link": {
+      "label": "Open Master To-Do List",
+      "url": "https://webermanapps.github.io/mt-8aeb77fe/"
+     },
+     "source": "Master To-Do List, Dec 27"
+    },
+    {
+     "title": "Loved Agent Automation Idea (1)",
+     "stage": "Suggested",
+     "summary": "Research Handed Grok Bot 1 Of Your 18 Loved Agent Automation Ideas On Dec 27.",
+     "next": "Review The Idea With Grok Bot.",
+     "source": "Team Feed, Dec 27"
+    }
+   ],
+   "note": "",
+   "routines": {
+    "source": "routines.json",
+    "updated": "",
+    "active": [
+     "Morning Report",
+     "Morning Brief",
+     "Weekly Decision Deck",
+     "Deck Results Router"
+    ],
+    "paused": [
+     "Evening Report"
+    ]
+   },
+   "dashboard": "https://webermanapps.github.io/grokbot-cc-7b9szx1e/"
+  },
+  {
+   "name": "UpKeep Develop",
+   "role": "Smart Upkeep App & Site",
+   "group": "UpKeep Team",
+   "projects": [
+    {
+     "title": "Smart Upkeep Launch & App Build",
+     "stage": "Active",
+     "summary": "Launch Summary v7 Handed To UpKeep Develop; Member App At smartupkeep-pwa.vercel.app; EIN Registered. Builder's License BCC-2030 Draft Awaits Your Details.",
+     "next": "Send Your Details For The Builder's License BCC-2030 Draft.",
+     "link": {
+      "label": "Open Smart Upkeep App",
+      "url": "https://smartupkeep-pwa.vercel.app"
+     },
+     "source": "Task Brief, Dec 27; Master To-Do List (EIN Done)"
+    }
+   ],
+   "note": "",
+   "routines": {
+    "source": "upkeep-cc-d36d3521/routines.json",
+    "updated": "2026-10-16",
+    "active": [],
+    "paused": [
+     "UpKeep Morning Run",
+     "smartupkeep.ai Site Watch"
+    ]
+   },
+   "dashboard": "https://webermanapps.github.io/upkeep-cc-d36d3521/"
+  },
+  {
+   "name": "Ethan",
+   "role": "UpKeep Command",
+   "group": "UpKeep Team",
+   "projects": [
+    {
+     "title": "Ethan's Checkr Background Check",
+     "stage": "Waiting",
+     "summary": "Still Open On Ethan's Onboarding List; Checkr Email Not Received As Of Dec 25.",
+     "next": "Finish The Checkr Background Check.",
+     "source": "Memory, Dec 25"
+    }
+   ],
+   "note": "",
+   "routines": {
+    "source": "upkeep-owner-xhcdx0/routines.json",
+    "updated": "2026-10-17",
+    "active": [],
+    "paused": []
+   },
+   "dashboard": "https://webermanapps.github.io/upkeep-owner-xhcdx0/"
+  },
+  {
+   "name": "Members Agent",
+   "role": "UpKeep Team",
+   "group": "UpKeep Team",
+   "projects": [],
+   "note": "UpKeep Team Role — No Separate Project Listed",
+   "routines": null
+  },
+  {
+   "name": "Technicians Agent",
+   "role": "UpKeep Team",
+   "group": "UpKeep Team",
+   "projects": [],
+   "note": "UpKeep Team Role — No Separate Project Listed",
+   "routines": null
+  },
+  {
+   "name": "Tools & Equipment Agent",
+   "role": "UpKeep Team",
+   "group": "UpKeep Team",
+   "projects": [],
+   "note": "UpKeep Team Role — No Separate Project Listed",
+   "routines": null
+  },
+  {
+   "name": "Scheduling Agent",
+   "role": "UpKeep Team",
+   "group": "UpKeep Team",
+   "projects": [],
+   "note": "UpKeep Team Role — No Separate Project Listed",
+   "routines": null
+  },
+  {
+   "name": "UpKeep Security",
+   "role": "UpKeep Team",
+   "group": "UpKeep Team",
+   "projects": [],
+   "note": "UpKeep Team Role — No Separate Project Listed",
+   "routines": null
+  },
+  {
+   "name": "Email Sorting",
+   "role": "Email Management",
+   "group": "Operations",
+   "projects": [
+    {
+     "title": "Email Sorting & Subscription Cleanup",
+     "stage": "Active",
+     "summary": "Email Management Dashboard; Yahoo Business Inbox maxweberman@webermanconstruction.com Read-Only Cleanup; Fresh max@smartupkeep.com Workspace Setup Still Open.",
+     "next": "Finish Sorting, Then Set Up The Fresh Workspace.",
+     "link": {
+      "label": "Open Email Management Dashboard",
+      "url": "https://webermanapps.github.io/es-ci17mhru2d86/"
+     },
+     "source": "Task Brief, Dec 27"
+    }
+   ],
+   "note": "",
+   "routines": {
+    "source": "es-ci17mhru2d86/routines.json",
+    "updated": "2026-12-23 14:15 ICT",
+    "active": [],
+    "paused": []
+   },
+   "dashboard": "https://webermanapps.github.io/es-ci17mhru2d86/"
+  },
+  {
+   "name": "Junk Removal",
+   "role": "Files & Drive Cleanup",
+   "group": "Operations",
+   "projects": [
+    {
+     "title": "Hard Drives, Dropbox & Computer Deduplication",
+     "stage": "Active",
+     "summary": "Coach's Junk Removal Plan; Review Of The Second Dropbox Upload Folders \"Dropbox\" And \"More Dropbox Files\"; External Hard Drives, Skipping Videos.",
+     "next": "Finish Reviewing The Two Uploaded Dropbox Folders.",
+     "source": "Memory, Dec 20–24"
+    }
+   ],
+   "note": "",
+   "routines": null
+  },
+  {
+   "name": "Security",
+   "role": "Security & Page Locks",
+   "group": "Direct Report",
+   "projects": [
+    {
+     "title": "Back Up Everything",
+     "stage": "Waiting",
+     "summary": "Plan Ready, Waiting On A Storage Choice.",
+     "next": "Pick Dropbox Or A Dedicated Backup Service.",
+     "source": "Security projects.json, Oct 16"
+    },
+    {
+     "title": "Lock Down The Build",
+     "stage": "Waiting",
+     "summary": "Handed To UpKeep, Plan Ready, Nothing Changed Yet.",
+     "next": "Your OKs: GitHub Pro, Cloudflare Login, Then Private Repos And Unique Passwords.",
+     "source": "Security projects.json, Oct 16"
+    },
+    {
+     "title": "Old Public Copies Takedown",
+     "stage": "Waiting",
+     "summary": "Copies Found And Listed, Nothing Taken Down.",
+     "next": "Confirm Each Copy, Then Security Takes It Down.",
+     "source": "Security projects.json, Oct 16"
+    },
+    {
+     "title": "Set Up 1Password And 2FA",
+     "stage": "Waiting",
+     "summary": "Checklist Sent, Not Started.",
+     "next": "Work Through The Checklist.",
+     "source": "Security projects.json, Oct 16"
+    },
+    {
+     "title": "Narrow Agent GitHub Access",
+     "stage": "Waiting",
+     "summary": "Plan Written With Grok Bot, Shared Login Still In Use.",
+     "next": "Account Owner Creates The Tokens.",
+     "source": "Security projects.json, Oct 16"
+    },
+    {
+     "title": "Shared-Browser Sign-Out",
+     "stage": "Planned",
+     "summary": "Was Scheduled For Security Day, Fri Oct 16, 2026; No Completion Recorded.",
+     "next": "Security Signs Out Of Unneeded Sessions.",
+     "source": "Security projects.json, Oct 16"
+    },
+    {
+     "title": "Emergency Access Plan",
+     "stage": "Planned",
+     "summary": "Approved, Not Started.",
+     "next": "Security Writes The Plan, Then You Review.",
+     "source": "Security projects.json, Oct 16"
+    },
+    {
+     "title": "Credit Freeze And Fraud Alerts",
+     "stage": "Waiting",
+     "summary": "Approved, Not Started.",
+     "next": "Set Up Credit Freezes And Fraud Alerts.",
+     "source": "Security projects.json, Oct 16"
+    },
+    {
+     "title": "Security Score At The Top",
+     "stage": "Planned",
+     "summary": "Approved, Not Started.",
+     "next": "Security Adds The Score To Its Dashboard.",
+     "source": "Security projects.json, Oct 16"
+    }
+   ],
+   "note": "",
+   "routines": {
+    "source": "security-07940c684c/routines.json",
+    "updated": "2026-10-15 23:55 ICT",
+    "active": [
+     "Security Morning Run",
+     "Weekly Exposure Check",
+     "Monthly Security Review"
+    ],
+    "paused": []
+   },
+   "dashboard": "https://webermanapps.github.io/security-07940c684c/"
+  },
+  {
+   "name": "Swatch",
+   "role": "Branding & Decks",
+   "group": "Balance",
+   "projects": [
+    {
+     "title": "Cross-Team Branding & Team Improvement Deck",
+     "stage": "Active",
+     "summary": "Shared Branding Kit Across Dashboards And Apps; Team Improvement Deck Pinned At Top; Credit-Card And Agent-Ideas Decks Requested Dec 26.",
+     "next": "Keep Branding Decks And Team Improvements Moving.",
+     "link": {
+      "label": "Open Swatch Dashboard",
+      "url": "https://webermanapps.github.io/branding-djqmb410/"
+     },
+     "source": "Task Brief, Dec 27"
+    },
+    {
+     "title": "Agent Idea Swipe Decks",
+     "stage": "Active",
+     "summary": "7 Idea Decks Open On Swatch's Shelf: 3 Agent Automation Decks (Dec 26) And 4 Entrepreneur Grok Bot Decks (Dec 27).",
+     "next": "Swipe The Open Idea Decks.",
+     "link": {
+      "label": "Open Swatch Dashboard",
+      "url": "https://webermanapps.github.io/branding-djqmb410/"
+     },
+     "source": "Swatch shelf.json, Dec 27"
+    }
+   ],
+   "note": "",
+   "routines": {
+    "source": "branding-djqmb410/routines.json",
+    "updated": "2026-10-16 12:50 ICT",
+    "active": [
+     "Dashboard Morning Report",
+     "Daily Style Swipe Deck",
+     "Style Swipe Submissions",
+     "Decks Finished Today Tracker",
+     "Deck Bank Refill"
+    ],
+    "paused": [
+     "Dashboard Evening Report"
+    ]
+   },
+   "dashboard": "https://webermanapps.github.io/branding-djqmb410/"
+  },
+  {
+   "name": "Research",
+   "role": "Research & Ideas",
+   "group": "Balance",
+   "projects": [
+    {
+     "title": "Daily Product & Agent Ideas Research",
+     "stage": "Active",
+     "summary": "Daily Improvement Ideas; Dec 26 Agent-Ideas Research (Credit-Card Offers, Class Actions, Unclaimed Money, Bill Negotiator). Dec 27: No Construction Bidding Ideas.",
+     "next": "Keep Researching Ideas For Your Review.",
+     "link": {
+      "label": "Open Research Dashboard",
+      "url": "https://webermanapps.github.io/rd-3k3k8jcaqb/"
+     },
+     "source": "Task Brief, Dec 27"
+    },
+    {
+     "title": "Topics To Explore Board",
+     "stage": "Active",
+     "summary": "Live Dec 27 With 22 Topics, Each With Primers, Short Videos, And Next Steps.",
+     "next": "Explore Topics And Pick Ones To Go Deeper On.",
+     "link": {
+      "label": "Open Topics To Explore",
+      "url": "https://webermanapps.github.io/rd-3k3k8jcaqb/topics/"
+     },
+     "source": "Team Feed, Dec 27"
+    }
+   ],
+   "note": "",
+   "routines": {
+    "source": "rd-3k3k8jcaqb/routines.json",
+    "updated": "2026-10-15 13:00 ICT",
+    "active": [
+     "Daily App Improvement Research",
+     "Weekly Field Scan"
+    ],
+    "paused": []
+   },
+   "dashboard": "https://webermanapps.github.io/rd-3k3k8jcaqb/"
+  },
+  {
+   "name": "Coach",
+   "role": "Agent Optimization",
+   "group": "Balance",
+   "projects": [
+    {
+     "title": "Weekly Agent Optimization & Project Suggestions",
+     "stage": "Active",
+     "summary": "Reviews Every Agent's Work Weekly And Proposes Improvements And Projects.",
+     "next": "Weekly Agent Review On Thursdays.",
+     "link": {
+      "label": "Open Coach Dashboard",
+      "url": "https://webermanapps.github.io/coach-dashboard/"
+     },
+     "source": "Task Brief, Dec 27"
+    }
+   ],
+   "note": "",
+   "routines": {
+    "source": "coach-dashboard/routines.json",
+    "updated": "2026-10-15 12:45 ICT",
+    "active": [
+     "Coach Morning Run",
+     "Weekly Agent Review"
+    ],
+    "paused": []
+   },
+   "dashboard": "https://webermanapps.github.io/coach-dashboard/"
+  },
+  {
+   "name": "Video & Photo",
+   "role": "Video & Photo",
+   "group": "Balance",
+   "projects": [],
+   "note": "Ongoing Role — No Separate Projects Listed",
+   "routines": {
+    "source": "video-photo-dashboard-70m4sfrw/routines.json",
+    "updated": "2026-10-15 07:26 ICT",
+    "active": [],
+    "paused": [
+     "Morning Report",
+     "Evening Report"
+    ]
+   },
+   "dashboard": "https://webermanapps.github.io/video-photo-dashboard-70m4sfrw/"
+  },
+  {
+   "name": "Legal",
+   "role": "Legal",
+   "group": "Balance",
+   "projects": [
+    {
+     "title": "Smart Upkeep Early-Customer Agreement",
+     "stage": "Waiting",
+     "summary": "Legal Asked Grok Bot And UpKeep Develop For A Smart Upkeep Status Sync For A Simple Early-Customer Agreement.",
+     "next": "Share The Smart Upkeep Status With Legal.",
+     "source": "Team Feed, Dec 21"
+    },
+    {
+     "title": "Consider Writing A Will",
+     "stage": "Waiting",
+     "summary": "Your Note On A Security Card, Passed To Legal.",
+     "next": "Legal Follows Up With You.",
+     "source": "Security projects.json, Oct 16"
+    }
+   ],
+   "note": "",
+   "routines": {
+    "source": "legal-0a84f667080d/routines.json",
+    "updated": "2026-10-15 14:15 ICT",
+    "active": [],
+    "paused": [
+     "Legal Morning Report"
+    ]
+   },
+   "dashboard": "https://webermanapps.github.io/legal-0a84f667080d/"
+  },
+  {
+   "name": "Nonshan",
+   "role": "WellNest",
+   "group": "Work",
+   "projects": [
+    {
+     "title": "WellNest Projects & Dashboard",
+     "stage": "Active",
+     "summary": "5 Swipeable Project Sets: Roselle, PowerHaus, Buds Station, Farm Box, And Site Plan.",
+     "next": "Review The Project Sets On The WellNest Dashboard.",
+     "link": {
+      "label": "Open WellNest Dashboard",
+      "url": "https://webermanapps.github.io/wellnest-dashboard/"
+     },
+     "source": "WellNest Dashboard Commit, Nov 3"
+    }
+   ],
+   "note": "",
+   "routines": null,
+   "dashboard": "https://webermanapps.github.io/wellnest-dashboard/"
+  },
+  {
+   "name": "Prop",
+   "role": "Properties",
+   "group": "Work",
+   "projects": [
+    {
+     "title": "Property Tax Appeal Baseline",
+     "stage": "Waiting",
+     "summary": "Baseline Research Prepared Dec 27 For Mellow Wood And Wickfield; Nothing Filed. Draft Marked For Review.",
+     "next": "Review The Draft; Outlook Not Promising For A Current Reduction, Watch 2027.",
+     "source": "ops/prop, Dec 27"
+    },
+    {
+     "title": "Loved Agent Automation Ideas (2)",
+     "stage": "Suggested",
+     "summary": "Research Handed Prop 2 Of Your 18 Loved Agent Automation Ideas On Dec 27.",
+     "next": "Review The Ideas With Prop.",
+     "source": "Team Feed, Dec 27"
+    }
+   ],
+   "note": "",
+   "routines": {
+    "source": "prop-dashboard/routines.json",
+    "updated": "2026-10-15 14:55 ICT",
+    "active": [
+     "Prop Morning Report",
+     "Rent Check",
+     "Monthly Rent Receipts",
+     "Monthly Property Review",
+     "USPS Wickfield Change Of Address Check"
+    ],
+    "paused": []
+   },
+   "dashboard": "https://webermanapps.github.io/prop-dashboard/"
+  },
+  {
+   "name": "Construction",
+   "role": "Construction",
+   "group": "Work",
+   "projects": [
+    {
+     "title": "Loved Agent Automation Idea (1)",
+     "stage": "Suggested",
+     "summary": "Research Handed Construction 1 Of Your 18 Loved Agent Automation Ideas On Dec 27.",
+     "next": "Review The Idea With Construction.",
+     "source": "Team Feed, Dec 27"
+    }
+   ],
+   "note": "On Standby — Not Bidding Construction Projects (As Of Dec 27, 2026)",
+   "routines": {
+    "source": "cd-4thwrkpz54/routines.json",
+    "updated": "2026-10-14 20:10 ICT",
+    "active": [
+     "Construction Morning Report",
+     "Builder License Watch"
+    ],
+    "paused": []
+   },
+   "dashboard": "https://webermanapps.github.io/cd-4thwrkpz54/"
+  },
+  {
+   "name": "Folio",
+   "role": "Portfolio & Finance",
+   "group": "Life",
+   "projects": [
+    {
+     "title": "Portfolio, Stocks & Credit Card Due Tracking",
+     "stage": "Active",
+     "summary": "Portfolio And Finance Tracking, Finance Review, And December Category Review. Research Handed Folio 4 Stocks (RGTI, LAES, PONY, QBTS) For Snapshots On Dec 27.",
+     "next": "Review The December Category Review And The 4 Stock Snapshots.",
+     "link": {
+      "label": "Open Folio Dashboard",
+      "url": "https://webermanapps.github.io/portfolio-dashboard/"
+     },
+     "source": "Team Feed, Dec 22–27"
+    },
+    {
+     "title": "Loved Agent Automation Ideas (8)",
+     "stage": "Suggested",
+     "summary": "Research Handed Folio 8 Of Your 18 Loved Agent Automation Ideas On Dec 27.",
+     "next": "Review The Ideas With Folio.",
+     "source": "Team Feed, Dec 27"
+    }
+   ],
+   "note": "",
+   "routines": {
+    "source": "portfolio-dashboard/routines.json",
+    "updated": "2026-12-22 14:04 ICT",
+    "active": [],
+    "paused": [
+     "Morning Report On Dashboard",
+     "200-Day Watchlist Buy Signals",
+     "Roth And Kraken Cost-Basis Reminder",
+     "Sunday Portfolio Review",
+     "Card Due Alerts",
+     "Card Category Leftovers Reminder",
+     "Monthly Statement Upload Nudge",
+     "Monthly Finance Statements Review",
+     "Mellow Wood Rent Check"
+    ]
+   },
+   "dashboard": "https://webermanapps.github.io/portfolio-dashboard/"
+  },
+  {
+   "name": "Blueprint",
+   "role": "Design",
+   "group": "Life",
+   "projects": [
+    {
+     "title": "Weberman Residence Spatial Study",
+     "stage": "Active",
+     "summary": "Interactive 3D Model, 2D Plan, And Drawing Sets; 94 Photorealistic Room And Outdoor Renders Published Dec 27.",
+     "next": "Review The Updated Renders And Model.",
+     "link": {
+      "label": "Open Weberman Residence",
+      "url": "https://webermanapps.github.io/weberman-residence/"
+     },
+     "source": "weberman-residence Repo, Dec 27"
+    }
+   ],
+   "note": "",
+   "routines": {
+    "source": "blueprint-dashboard/routines.json",
+    "updated": "2026-10-15 07:25 ICT",
+    "active": [
+     "Blueprint Morning Report",
+     "Deck Refill After Submit"
+    ],
+    "paused": [
+     "Blueprint Evening Report"
+    ]
+   },
+   "dashboard": "https://webermanapps.github.io/blueprint-dashboard/"
+  },
+  {
+   "name": "Thai",
+   "role": "Thai Language Study",
+   "group": "Life",
+   "projects": [
+    {
+     "title": "Thai Vocabulary Study",
+     "stage": "Active",
+     "summary": "Ongoing Study Sheet (90 Entries), Quiz, And Alphabet Sheets.",
+     "next": "Keep Adding Words And Practicing.",
+     "source": "thai-vocab-ongoing.md"
+    }
+   ],
+   "note": "",
+   "routines": null,
+   "dashboard": "https://webermanapps.github.io/thai-vocab-quiz/"
+  },
+  {
+   "name": "Blog",
+   "role": "Blog",
+   "group": "Life",
+   "projects": [],
+   "note": "Ongoing Role — No Separate Projects Listed",
+   "routines": {
+    "source": "blog-dashboard/routines.json",
+    "updated": "2026-10-15 23:39 ICT",
+    "active": [
+     "Blog Morning Report"
+    ],
+    "paused": [
+     "Blog Evening Report"
+    ]
+   },
+   "dashboard": "https://webermanapps.github.io/blog-dashboard/"
+  },
+  {
+   "name": "Miles Agent",
+   "role": "Travel & Card Points",
+   "group": "Life",
+   "projects": [
+    {
+     "title": "Loved Agent Automation Ideas (4)",
+     "stage": "Suggested",
+     "summary": "Research Handed Miles Agent 4 Of Your 18 Loved Agent Automation Ideas On Dec 27.",
+     "next": "Review The Ideas With Miles Agent.",
+     "source": "Team Feed, Dec 27"
+    }
+   ],
+   "note": "Travel And Card Points Role",
+   "routines": {
+    "source": "miles-dashboard/routines.json",
+    "updated": "2026-10-14 20:10 ICT",
+    "active": [
+     "Morning Report",
+     "Deck Submissions & Shelf Refill",
+     "Mom's Amex Offers Reminder"
+    ],
+    "paused": [
+     "Evening Report"
+    ]
+   },
+   "dashboard": "https://webermanapps.github.io/miles-dashboard/"
+  },
+  {
+   "name": "Writer",
+   "role": "Writing & Jokes",
+   "group": "Life",
+   "projects": [],
+   "note": "Ongoing Role — No Separate Projects Listed",
+   "routines": {
+    "source": "jokes-cc-5a640f18188c/routines.json",
+    "updated": "2026-10-14 20:08 ICT",
+    "active": [
+     "Writer Morning Report"
+    ],
+    "paused": []
+   },
+   "dashboard": "https://webermanapps.github.io/jokes-cc-5a640f18188c/"
+  },
+  {
+   "name": "Household",
+   "role": "Home & Family",
+   "group": "Life",
+   "projects": [
+    {
+     "title": "Loved Agent Automation Ideas (2)",
+     "stage": "Suggested",
+     "summary": "Research Handed Household 2 Of Your 18 Loved Agent Automation Ideas On Dec 27.",
+     "next": "Review The Ideas With Household.",
+     "source": "Team Feed, Dec 27"
+    }
+   ],
+   "note": "Home And Family Role",
+   "routines": {
+    "source": "household-dashboard/routines.json",
+    "updated": "2026-10-15 14:50 ICT",
+    "active": [
+     "To-Do Watcher"
+    ],
+    "paused": []
+   },
+   "dashboard": "https://webermanapps.github.io/household-dashboard/"
+  },
+  {
+   "name": "X",
+   "role": "X Account",
+   "group": "Life",
+   "projects": [],
+   "note": "Drafts Only, Never Posts Without Your OK — Reconnecting Your X Account Came Up Dec 27",
+   "routines": null
+  },
+  {
+   "name": "History",
+   "role": "History Study",
+   "group": "Life",
+   "projects": [],
+   "note": "Ongoing Role — No Separate Projects Listed",
+   "routines": null
+  },
+  {
+   "name": "Scout",
+   "role": "@AMomentInThai YouTube",
+   "group": "Paused On Apps Home",
+   "projects": [
+    {
+     "title": "@AMomentInThai YouTube Shorts Channel",
+     "stage": "Active",
+     "summary": "Daily Shorts Channel, Page Scan, And Market Research.",
+     "next": "Keep The Daily Shorts And Channel Scans Going.",
+     "link": {
+      "label": "Open Scout Dashboard",
+      "url": "https://webermanapps.github.io/scout-dashboard/"
+     },
+     "source": "Task Brief, Dec 27"
+    }
+   ],
+   "note": "",
+   "routines": {
+    "source": "scout-dashboard/routines.json",
+    "updated": "2026-10-15 14:51 ICT",
+    "active": [
+     "Morning Report",
+     "Channel Snapshot (Public Subs And Views)",
+     "Dashboard Rebuild"
+    ],
+    "paused": []
+   },
+   "dashboard": "https://webermanapps.github.io/scout-dashboard/"
+  }
+ ]
+}
