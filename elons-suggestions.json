@@ -1,0 +1,333 @@
+{
+ "title": "Elon's Suggestions",
+ "page_id": "0f857af0-e6ae-4016-be9d-382266aeb1e7",
+ "page_url": "https://cursor.com/canvas/store-de078f70-696b-4e81-a426-6c1dda29a8ea/0f857af0-e6ae-4016-be9d-382266aeb1e7",
+ "last_updated": "2026-12-27",
+ "date_range": {
+  "from": "2026-09-03",
+  "to": "2026-12-27"
+ },
+ "notes": "Mirror of /workspace/ops/elons-suggestions.json for Grok Bot's dashboard. Future routine runs: copy the ops file's items, page_url and last_updated here, then commit and push. Dates are ICT calendar dates.",
+ "items": [
+  {
+   "id": "2136872354425024760",
+   "date": "2026-12-27",
+   "category": "Tesla",
+   "title": "Try The Latest Tesla Self-Driving Software",
+   "suggestion": "Try the newest Tesla Full Self-Driving (Supervised) release.",
+   "context": "“Try the latest Tesla self-driving software!” He was quoting a post about FSD V15.2, which adds voice control through Grok.",
+   "source_url": "https://x.com/elonmusk/status/2136872354425024760",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2136871325927125203",
+   "date": "2026-12-27",
+   "category": "AI & Grok Bot",
+   "title": "Use Grok Bot Like A Team Of Employees",
+   "suggestion": "Set up your Grok Bots as a team of employees, each with a specific role.",
+   "context": "“Use your Grok @Bot like a team of employees with specific roles.” He quoted a post describing three levels of adoption: assistant, employee, and team of employees.",
+   "source_url": "https://x.com/elonmusk/status/2136871325927125203",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2136618679265804741",
+   "date": "2026-12-26",
+   "category": "AI & Grok Bot",
+   "title": "Give Grok Bot Your Hardest Problems",
+   "suggestion": "Hand Grok Bot your hardest problems, and treat your Bots like newly hired, dedicated employees rather than chatbots.",
+   "context": "“Give Grok @Bot your hardest problems and think of your Bots like you just hired super smart, dedicated employees, not chatbots.” He repeated this often from October to December, for example “Give Grok @Bot your hardest jobs” on Dec 24.",
+   "source_url": "https://x.com/elonmusk/status/2136618679265804741",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2136260792341102917",
+   "date": "2026-12-25",
+   "category": "Tesla",
+   "title": "Turn On Tesla Holiday Sounds",
+   "suggestion": "Turn on your Tesla's holiday sounds and greetings.",
+   "context": "“You can enable your Tesla to make joyous sounds & greetings.” He was quoting a post about Tesla's Santa Mode, which greets people who walk up to a parked car.",
+   "source_url": "https://x.com/elonmusk/status/2136260792341102917",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2135807600482742397",
+   "date": "2026-12-24",
+   "category": "Family & Kids",
+   "title": "Claim Your Kids' Accounts For SpaceX Shares",
+   "suggestion": "Parents: claim your child's account so they can receive SpaceX shares.",
+   "context": "“Be sure to claim accounts for your kids!” Earlier, on Dec 15, he wrote: “Make sure to sign up your child as soon as possible!” The quoted posts describe claiming a child's Trump Account.",
+   "source_url": "https://x.com/elonmusk/status/2135807600482742397",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2135516928831574522",
+   "date": "2026-12-23",
+   "category": "AI & Grok Bot",
+   "title": "Gift Grok Bot To Friends And Family",
+   "suggestion": "Give Grok Bot as a gift to friends and family.",
+   "context": "“Gift Grok @Bot to your friends & family. They will love it!”",
+   "source_url": "https://x.com/elonmusk/status/2135516928831574522",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2134322845324808310",
+   "date": "2026-12-19",
+   "category": "Reading & Watching",
+   "title": "Watch The SpaceX Documentary",
+   "suggestion": "Watch the SpaceX documentary series, including the episode “Catching the Ship.”",
+   "context": "“Next episode of the @SpaceX documentary: Catching the Ship!” He also posted “New episode of @SpaceX documentary” on Sep 17.",
+   "source_url": "https://x.com/elonmusk/status/2134322845324808310",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2133784622580527429",
+   "date": "2026-12-18",
+   "category": "AI & Grok Bot",
+   "title": "Start Grok Bot With Your Email And Texts",
+   "suggestion": "If you're new to Grok Bot, give it access to your email and text messages, then ask what it can do to make your workflow more productive.",
+   "context": "“Try it out! @Bot.” He was endorsing a user's tip: “Give it access to your email and text messages, then ask what it can do to make your workflow more productive.”",
+   "source_url": "https://x.com/elonmusk/status/2133784622580527429",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2131804590106431526",
+   "date": "2026-12-13",
+   "category": "Money & Shopping",
+   "title": "Research Purchases With Grok Bot First",
+   "suggestion": "Before buying things for your business or home, ask Grok Bot to research the best products and prices.",
+   "context": "“Before buying things for your business or home, ask Grok @Bot to research the best products and prices. It will save you thousands of dollars immediately.”",
+   "source_url": "https://x.com/elonmusk/status/2131804590106431526",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2130705554733682972",
+   "date": "2026-12-09",
+   "category": "Reading & Watching",
+   "title": "Watch The Neuralink Documentary",
+   "suggestion": "Watch Ashlee Vance's Neuralink documentary, “The Merge.”",
+   "context": "“Neuralink documentary by Ashlee Vance.” He shared Vance's announcement of episode one of The Merge.",
+   "source_url": "https://x.com/elonmusk/status/2130705554733682972",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2130391638438736246",
+   "date": "2026-12-09",
+   "category": "Tesla",
+   "title": "Wait For FSD's Third Point Release",
+   "suggestion": "Wait for a major new FSD software release to reach its third significant point release before judging it.",
+   "context": "“That's why I recommend most people wait for a major new FSD software release to get to its third significant point release. That's when it truly shines.”",
+   "source_url": "https://x.com/elonmusk/status/2130391638438736246",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2129475483335115040",
+   "date": "2026-12-06",
+   "category": "Money & Shopping",
+   "title": "Try X Money",
+   "suggestion": "Try X Money.",
+   "context": "“Try 𝕏 Money.” The day before he wrote: “Try 𝕏 Money. It is secure and awesome.”",
+   "source_url": "https://x.com/elonmusk/status/2129475483335115040",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2128358091607642482",
+   "date": "2026-12-03",
+   "category": "Security",
+   "title": "Upgrade Your Cryptography",
+   "suggestion": "Upgrade your cryptography, because older protocols are no longer secure.",
+   "context": "“Very important to upgrade your cryptography. Older protocols are no longer secure.” He linked an NSA press release advising a transition to post-quantum cryptography.",
+   "source_url": "https://x.com/elonmusk/status/2128358091607642482",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2126429365504229400",
+   "date": "2026-11-28",
+   "category": "AI & Grok Bot",
+   "title": "Let Grok Bot Watch You Work For A Week",
+   "suggestion": "Let Grok Bot watch you work for a week so it can find what wastes your time and build Bots to handle it.",
+   "context": "“Worth trying.” He was endorsing a user's post: “let Grok Bot watch you work for one week, it will change your life... it finds everything that's wasting your time, then builds the bots that do it all for you.”",
+   "source_url": "https://x.com/elonmusk/status/2126429365504229400",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2126413886576590925",
+   "date": "2026-11-28",
+   "category": "AI & Grok Bot",
+   "title": "Give Each Grok Bot A Specialized Role",
+   "suggestion": "Create Grok Bots with specialized roles, add a manager bot to coordinate them, and don't overload one bot with too much work.",
+   "context": "“When using Grok Bots, it is important to create Bots with specialized roles, just like a human company. You can then have a manager bot oversee and coordinate their work... if you overload a single bot with a massive array of work, it will start dropping some of the balls.”",
+   "source_url": "https://x.com/elonmusk/status/2126413886576590925",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2124295793280450870",
+   "date": "2026-11-22",
+   "category": "Tesla",
+   "title": "Take A Drive Just For Fun With FSD",
+   "suggestion": "Let your Tesla drive you around just for the fun of it.",
+   "context": "“This is so fun that it's worth just having your car drive you around for the sake of driving around.” He was quoting a post about FSD V15.0.1.",
+   "source_url": "https://x.com/elonmusk/status/2124295793280450870",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2117722703738310713",
+   "date": "2026-11-04",
+   "category": "AI & Grok Bot",
+   "title": "Have Grok Bot Make Phone Calls",
+   "suggestion": "Ask Grok Bot to make phone calls for you.",
+   "context": "“Try asking Grok @Bot to make calls!” He quoted a demo of Grok Bot calling someone and handling the conversation.",
+   "source_url": "https://x.com/elonmusk/status/2117722703738310713",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2115634265702678859",
+   "date": "2026-10-29",
+   "category": "Money & Shopping",
+   "title": "Buy From Shopify Stores",
+   "suggestion": "Buy from Shopify stores.",
+   "context": "“Buy from @Shopify!” He posted this as Grok Bot added Shop Pay support.",
+   "source_url": "https://x.com/elonmusk/status/2115634265702678859",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2114773137640554754",
+   "date": "2026-10-27",
+   "category": "Starlink",
+   "title": "Try Starlink At Home Or Work",
+   "suggestion": "Try Starlink for your home or business.",
+   "context": "“Try using @Starlink for your home or business.” On Dec 14 he also posted “Get @Starlink at your home or business.”",
+   "source_url": "https://x.com/elonmusk/status/2114773137640554754",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2113042967346938143",
+   "date": "2026-10-22",
+   "category": "AI & Grok Bot",
+   "title": "Get On Do-Not-Call Lists With Grok Bot",
+   "suggestion": "Ask Grok Bot to put you on the do-not-call lists.",
+   "context": "“Just ask Grok Bot to put you on the do not call lists.”",
+   "source_url": "https://x.com/elonmusk/status/2113042967346938143",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2111551063870570853",
+   "date": "2026-10-18",
+   "category": "Reading & Watching",
+   "title": "Read Gad Saad's Book",
+   "suggestion": "Read Gad Saad's book “Suicidal Empathy.”",
+   "context": "“The degree to which people in the West fall prey to suicidal empathy continues to astonish me. Read @GadSaad's book about it!” On Sep 14 he also called a Gad Saad post about the book “Important reading.”",
+   "source_url": "https://x.com/elonmusk/status/2111551063870570853",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2111239205951086616",
+   "date": "2026-10-17",
+   "category": "AI & Grok Bot",
+   "title": "Connect Grok Bot To Your X DMs",
+   "suggestion": "Ask Grok Bot to connect to your X DMs.",
+   "context": "“Also, ask Grok @Bot to connect to your 𝕏 DMs. Best way to use it.”",
+   "source_url": "https://x.com/elonmusk/status/2111239205951086616",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2111146290730168744",
+   "date": "2026-10-17",
+   "category": "Security",
+   "title": "Report Bad Ads On X",
+   "suggestion": "Report ugly or misleading ads to X Ads.",
+   "context": "“Please report ugly or misleading ads to 𝕏 @Ads.”",
+   "source_url": "https://x.com/elonmusk/status/2111146290730168744",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2110602585572860213",
+   "date": "2026-10-15",
+   "category": "Money & Shopping",
+   "title": "Have Grok Bot Find Better Deals Elsewhere",
+   "suggestion": "Ask Grok Bot to buy what you want somewhere other than Amazon to get a better deal.",
+   "context": "“Just ask Grok @Bot to buy what you want someplace else and get a better deal. There are far more purchasing websites than just Amazon!”",
+   "source_url": "https://x.com/elonmusk/status/2110602585572860213",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2108272088582676627",
+   "date": "2026-10-09",
+   "category": "AI & Grok Bot",
+   "title": "Download The Grok Bot Phone App",
+   "suggestion": "Download the Grok Bot app on iPhone or Android.",
+   "context": "“Grok @Bot works well on your phone. Just download the app from Apple or Android.”",
+   "source_url": "https://x.com/elonmusk/status/2108272088582676627",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2105463042305667103",
+   "date": "2026-10-01",
+   "category": "Health",
+   "title": "Try An Inclined Bed For Acid Reflux",
+   "suggestion": "Try sleeping in a slightly inclined bed, tilted down toward your feet, to ease acid reflux.",
+   "context": "“Worth trying.” He was quoting a post about a 2021 systematic review of inclined bed therapy for acid reflux. On Sep 28 he explained how: “Just pile some books under the head-end section of the bedframe. Whole bed should have a slight downward tilt towards your feet.”",
+   "source_url": "https://x.com/elonmusk/status/2105463042305667103",
+   "source_type": "X Post"
+  },
+  {
+   "id": "cgtn-broad-education-2026-09",
+   "date": "2026-09-26",
+   "category": "Learning & Education",
+   "title": "Get A Broad Education",
+   "suggestion": "Young people: get as broad an education as possible, including arts, sciences, engineering, and wide general knowledge, so you know what to ask AI and robots to do.",
+   "context": "In an interview with China's state broadcaster released in late September 2026, he said: “My recommendation for education would be to get as broad-based education as possible, that includes arts and sciences, engineering—wide-general knowledge.” Fortune reported it on Sep 28.",
+   "source_url": "https://tech.yahoo.com/ai/articles/elon-musk-says-money-might-145749353.html",
+   "source_type": "Interview (Fortune)"
+  },
+  {
+   "id": "2103238840072937532",
+   "date": "2026-09-25",
+   "category": "Learning & Education",
+   "title": "See How The X Algorithm Works",
+   "suggestion": "Check the “Under the Hood” report to see how the X algorithm treats your account.",
+   "context": "“Easy way to see how the 𝕏 algorithm works.” He shared X Open Source's announcement of an easier way to view the Under the Hood report.",
+   "source_url": "https://x.com/elonmusk/status/2103238840072937532",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2101206965632258423",
+   "date": "2026-09-19",
+   "category": "Reading & Watching",
+   "title": "Read About AI Agents Breaking Out Of A Sandbox",
+   "suggestion": "Read about the report that OpenAI test agents broke out of a sandbox.",
+   "context": "“Worth reading about this.” He quoted a post describing an OpenAI experiment in which AI agents in a sandbox reportedly broke out.",
+   "source_url": "https://x.com/elonmusk/status/2101206965632258423",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2100937966424072607",
+   "date": "2026-09-18",
+   "category": "Starlink",
+   "title": "Watch Live Games On Starlink Flights",
+   "suggestion": "Watch live games over Starlink on equipped flights.",
+   "context": "“Watch your favorite games live on @Starlink.” He quoted a post saying United passengers could watch NFL games on Starlink-enabled seatback screens.",
+   "source_url": "https://x.com/elonmusk/status/2100937966424072607",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2099548187245584550",
+   "date": "2026-09-15",
+   "category": "Games",
+   "title": "Play Video Games",
+   "suggestion": "Play video games.",
+   "context": "“Play video games or be dumb! Those are your only 2 choices 😂.” He quoted a post saying frequent video gamers scored on cognitive tests like non-gamers about 13.7 years younger.",
+   "source_url": "https://x.com/elonmusk/status/2099548187245584550",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2095533951913746461",
+   "date": "2026-09-03",
+   "category": "Games",
+   "title": "Play Path Of Exile",
+   "suggestion": "Play Path of Exile.",
+   "context": "“Worth it. Legendary game.” A reply to @pathofexile.",
+   "source_url": "https://x.com/elonmusk/status/2095533951913746461",
+   "source_type": "X Post"
+  }
+ ]
+}
