@@ -2,13 +2,33 @@
  "title": "Elon's Suggestions",
  "page_id": "0f857af0-e6ae-4016-be9d-382266aeb1e7",
  "page_url": "https://cursor.com/canvas/store-de078f70-696b-4e81-a426-6c1dda29a8ea/0f857af0-e6ae-4016-be9d-382266aeb1e7",
- "last_updated": "2026-12-27",
+ "last_updated": "2026-12-28",
  "date_range": {
   "from": "2026-09-03",
-  "to": "2026-12-27"
+  "to": "2026-12-28"
  },
  "notes": "Mirror of /workspace/ops/elons-suggestions.json for Grok Bot's dashboard. Future routine runs: copy the ops file's items, page_url and last_updated here, then commit and push. Dates are ICT calendar dates.",
  "items": [
+  {
+   "id": "2137246492700094800",
+   "date": "2026-12-28",
+   "category": "AI & Grok Bot",
+   "title": "Try Grok Bot With Grok Build",
+   "suggestion": "Use Grok Bot with Grok Build to build and host apps, letting your Bot run the whole process, including parallel coding agents.",
+   "context": "“Grok @Bot can use Grok Build.” He quoted a post saying: “I strongly recommend that you try Grok Bot with Grok Build. It can literally build and host anything, and the whole process is easy. Your Grok Bot manages the whole process end to end, including spooling up parallel coding agents using any model.”",
+   "source_url": "https://x.com/elonmusk/status/2137246492700094800",
+   "source_type": "X Post"
+  },
+  {
+   "id": "2137009519335182585",
+   "date": "2026-12-27",
+   "category": "Family & Kids",
+   "title": "Claim Your Kids' Accounts Even After The First Transfer",
+   "suggestion": "If you haven't claimed your child's account yet, still claim it: children whose accounts are claimed after the first transfer will also get 2 SpaceX shares.",
+   "context": "“As soon as possible, SpaceX will transfer 2 shares to every child in America whose account was claimed after the initial transfer happened last week.” This follows his Dec 24 post urging parents to claim accounts for their kids.",
+   "source_url": "https://x.com/elonmusk/status/2137009519335182585",
+   "source_type": "X Post"
+  },
   {
    "id": "2136872354425024760",
    "date": "2026-12-27",
