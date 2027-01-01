@@ -1,13 +1,43 @@
 {
   "page_id": "0f857af0-e6ae-4016-be9d-382266aeb1e7",
   "page_url": "https://cursor.com/canvas/store-de078f70-696b-4e81-a426-6c1dda29a8ea/0f857af0-e6ae-4016-be9d-382266aeb1e7",
-  "last_updated": "2026-12-29",
+  "last_updated": "2027-01-01",
   "date_range": {
     "from": "2026-09-03",
-    "to": "2026-12-29"
+    "to": "2027-01-01"
   },
   "notes": "Dates are calendar dates in ICT (UTC+7). Dedupe future items by id (X status id) and by source_url. Edit the same Page by page_id.",
   "items": [
+    {
+      "id": "2138759186758684739",
+      "date": "2027-01-01",
+      "category": "AI & Grok Bot",
+      "title": "Check Out The Grok Manhattan Project",
+      "suggestion": "Explore the Grok Manhattan Project, a full 3D reconstruction of Manhattan built by a single Grok 5 session that launched over 29,000 agents.",
+      "context": "“Check out the Grok Manhattan Project.” He quoted a post saying a single Grok 5 session launched 29k+ agents on its own to reconstruct Manhattan down to every building (inside and out), subway stop, and even scaffolding placed from real city permit data.",
+      "source_url": "https://x.com/elonmusk/status/2138759186758684739",
+      "source_type": "X Post"
+    },
+    {
+      "id": "2138523654501683429",
+      "date": "2026-12-31",
+      "category": "AI & Grok Bot",
+      "title": "Let Grok Bot Troubleshoot Your Home Internet",
+      "suggestion": "Have Grok Bot run network tests on a long-running home internet problem, find the cause, and call your provider to escalate and book the fix.",
+      "context": "“It’s that good.” He quoted a post saying the poster's Grok Bots looked into a years-long home network issue, found packet loss from a bad Fios ONT box outside the house, then called Verizon, escalated the issue, and booked the repair.",
+      "source_url": "https://x.com/elonmusk/status/2138523654501683429",
+      "source_type": "X Post"
+    },
+    {
+      "id": "2138475914967330927",
+      "date": "2026-12-31",
+      "category": "Money & Shopping",
+      "title": "Use Grok Bot To Cut Your Bills",
+      "suggestion": "Have Grok Bot audit your bills, drop add-ons you don't need, call retention to negotiate lower rates, and cancel memberships you don't use.",
+      "context": "“Most people still don’t realize that Grok @Bot can both save and earn you money.” He added that a friend had Bot call to cancel a gym membership and it was relentless. He quoted a post where Grok Bot found a $25 add-on, called Frontier retention, and cut an internet bill from $64.99 to $19.99 a month ($540 a year saved).",
+      "source_url": "https://x.com/elonmusk/status/2138475914967330927",
+      "source_type": "X Post"
+    },
     {
       "id": "2137710156620169245",
       "date": "2026-12-29",
